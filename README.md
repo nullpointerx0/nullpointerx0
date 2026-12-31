@@ -1,128 +1,74 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg">
-  <img src="assets/banner.svg" width="100%" alt="Pranav V. nullpointerx0: every address starts at zero.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Pranav V. The handle nullpointerx0 is a pointer that moves along six memory addresses and prints the line stored at each one.">
 </picture>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <img src="assets/typing-light.svg" width="100%" alt="Dereferencing null since 0x00. Detecting threats in encrypted traffic. My homelab has better uptime than my sleep. Proving access rules before they ship. Containing ransomware in Kubernetes. Currently watching: packets and donghua.">
-</picture>
+I build security tools, and I want them to show their working. I'm a second-year computer science student at RV College of Engineering, Bengaluru, graduating in 2028. Reach me at [quantum.coder255@protonmail.com](mailto:quantum.coder255@protonmail.com).
 
-[![GitHub](https://img.shields.io/badge/GitHub-nullpointerx0-1b1238?style=for-the-badge&logo=github&logoColor=white&labelColor=6e4fc4)](https://github.com/nullpointerx0)
-[![Email](https://img.shields.io/badge/Email-quantum.coder255%40protonmail.com-1b1238?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=6e4fc4)](mailto:quantum.coder255@protonmail.com)
-[![RVCE](https://img.shields.io/badge/RVCE-Bengaluru-1b1238?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=6e4fc4)](https://rvce.edu.in)
+## [AnchorGate](https://github.com/nullpointerx0/AnchorGate) catches malware hiding in AI traffic
 
-</div>
+<a href="https://github.com/nullpointerx0/AnchorGate"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/anchorgate-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/anchorgate-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/anchorgate-dark.svg">
+  <img src="assets/anchorgate-light.svg" width="100%" alt="Traffic from three programs passes a gate. OpenCode and Codex come out benign. The malware emulator, whose packets repeat at a fixed interval, is flagged as a command channel.">
+</picture></a>
 
----
+**Why it matters:** firewalls trust calls to AI services, so attackers have started sending their commands through them. Decrypting everyone's traffic to find them creates a privacy problem of its own. AnchorGate never opens it. It works from packet sizes, directions and timing, plus server names when they're visible, and names the program behind each alert.
 
-## About Me
+**How well it works:** macro-F1 of 0.880 on sessions recorded after the training data, with 1 false alarm in 275 benign sessions. The attacks are lab emulators, not live malware, and the animation is a simplified picture. Built with two teammates.
 
-I build security and systems projects, and I like the kind where being wrong is visible: a detector that reports its false alarms, a policy that has to be proved before it installs, an agent that checks a kill switch before it touches a cluster.
+`Python` `LightGBM` `scikit-learn` `packet capture`
 
-B.E. Computer Science and Engineering at RV College of Engineering, Bengaluru. Second year, class of 2028.
+### [ADCE](https://github.com/nullpointerx0/ADCE) makes the database refuse
 
----
+<a href="https://github.com/nullpointerx0/ADCE"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/adce-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/adce-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/adce-dark.svg">
+  <img src="assets/adce-light.svg" width="100%" alt="The same query returns 57 rows when the purpose is LOAN_ASSESSMENT and 0 rows when it is CROSS_SELL.">
+</picture></a>
 
-## What I Build
+**Why it matters:** consent is usually checked in application code, and one service that forgets the check leaks someone's data. ADCE moves the rule into PostgreSQL. The same query gives a loan service 57 rows and a marketing dashboard none.
 
-| Area | What I do |
-|---|---|
-| Network security | Encrypted-traffic analysis, malicious AI-channel detection |
-| Verified access control | Consent rules enforced as row-level security and proved with Z3 |
-| Cloud and containers | Kubernetes incident response, ransomware containment, Docker everywhere |
-| Algorithms | Parallel search in C++, graph labeling, dynamic shortest paths |
-| Hardware and IoT | ESP32 firmware, MQTT pipelines, sensor dashboards |
-
----
-
-## Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[AnchorGate](https://github.com/nullpointerx0/AnchorGate)**: malicious AI traffic, no decryption
-
-Classifies network sessions from packet sizes, direction and timing, on one host or as a gateway for a whole hotspot. Macro-F1 0.880 on sessions recorded after the training data, against lab-emulated attacks. Course project with teammates.
-
-`Python` `LightGBM` `scikit-learn` `Packet capture`
-
-</td>
-<td width="50%" valign="top">
-
-**[ADCE](https://github.com/nullpointerx0/ADCE)**: access control with a proof
-
-Data comes back only for a purpose its owner consented to. Z3 proves every policy against a specification before it installs, and caught 20 of 20 deliberately broken ones.
+**How well it works:** the Z3 solver has to prove every policy before it can be installed. It caught all 20 of the policies I broke on purpose.
 
 `Python` `Z3` `PostgreSQL` `FastAPI`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### [KubeHeal](https://github.com/PRATHVI9607/Unisys_Model/tree/kubeheal-final) contains ransomware in a cluster
 
-**[KubeHeal](https://github.com/PRATHVI9607/Unisys_Model/tree/kubeheal-final)**: Kubernetes incident response
+<a href="https://github.com/PRATHVI9607/Unisys_Model/tree/kubeheal-final"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/kubeheal-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/kubeheal-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kubeheal-dark.svg">
+  <img src="assets/kubeheal-light.svg" width="100%" alt="One pod in a row starts encrypting files and turns red. It is frozen, snapshotted, quarantined, restored, rescanned and released healthy.">
+</picture></a>
 
-Team project that detects config drift and ransomware-like activity, then contains it. I built the Executor: the only agent allowed to make remediation changes, with a ledger and a kill switch.
+**Why it matters:** once a container starts encrypting files, every minute spent waiting for a person costs data. I built the Executor, the one agent in this team project that is allowed to make the fix. It checks a kill switch before every write.
+
+**How well it works:** a scripted alert went through all six steps on a local cluster. Live detection still needs its own test.
 
 `Python` `Kubernetes` `Redis` `Falco`
 
-</td>
-<td width="50%" valign="top">
+### [SEATL](https://github.com/nullpointerx0/SEATL) solves a puzzle too big to brute-force
 
-**[SEATL](https://github.com/nullpointerx0/SEATL)**: graph labeling at scale
+<a href="https://github.com/nullpointerx0/SEATL"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/seatl-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/seatl-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/seatl-dark.svg">
+  <img src="assets/seatl-light.svg" width="100%" alt="A labeling of K(5,5) found by the solver. Edges light up in order of weight and fill every slot from 22 to 46 exactly once.">
+</picture></a>
 
-Parallel C++ solver for super edge-antimagic total labelings of complete bipartite graphs. Labels and verifies K(25,25) in 9.8 s on 8 threads. Joint research, paper in preparation.
+**Why it matters:** number every edge of a graph so that the totals run in one unbroken sequence, with no repeats and no gaps. K(25,25) has 625 edges, so trying every order is hopeless. The animation is a real K(5,5) answer from the solver.
 
-`C++17` `OpenMP` `Tabu search`
+**How well it works:** it finds and checks a K(25,25) labeling in 9.8 seconds on 8 threads. Joint research, paper in preparation.
 
-</td>
-</tr>
-</table>
+`C++17` `OpenMP` `tabu search`
 
-Also: [jute disease early warning](https://github.com/nullpointerx0/-jute-disease-forecast) (ESP32 to LSTM) and [ADAPTSKEL](https://github.com/PRATHVI9607/ADAPTSKEL) (shortest paths on changing graphs, team).
+## Also
 
----
-
-## Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-1b1238?style=flat-square&logo=python&logoColor=white&labelColor=6e4fc4)
-![C++](https://img.shields.io/badge/C%2B%2B-1b1238?style=flat-square&logo=cplusplus&logoColor=white&labelColor=6e4fc4)
-![C](https://img.shields.io/badge/C-1b1238?style=flat-square&logo=c&logoColor=white&labelColor=6e4fc4)
-![SQL](https://img.shields.io/badge/SQL-1b1238?style=flat-square&logo=sqlite&logoColor=white&labelColor=6e4fc4)
-![Linux](https://img.shields.io/badge/Linux-1b1238?style=flat-square&logo=linux&logoColor=white&labelColor=6e4fc4)
-![Docker](https://img.shields.io/badge/Docker-1b1238?style=flat-square&logo=docker&logoColor=white&labelColor=6e4fc4)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-1b1238?style=flat-square&logo=kubernetes&logoColor=white&labelColor=6e4fc4)
-![Redis](https://img.shields.io/badge/Redis-1b1238?style=flat-square&logo=redis&logoColor=white&labelColor=6e4fc4)
-![FastAPI](https://img.shields.io/badge/FastAPI-1b1238?style=flat-square&logo=fastapi&logoColor=white&labelColor=6e4fc4)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1b1238?style=flat-square&logo=postgresql&logoColor=white&labelColor=6e4fc4)
-![PyTorch](https://img.shields.io/badge/PyTorch-1b1238?style=flat-square&logo=pytorch&logoColor=white&labelColor=6e4fc4)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1b1238?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=6e4fc4)
-![React](https://img.shields.io/badge/React-1b1238?style=flat-square&logo=react&logoColor=white&labelColor=6e4fc4)
-![Caddy](https://img.shields.io/badge/Caddy-1b1238?style=flat-square&logo=caddy&logoColor=white&labelColor=6e4fc4)
-![Wireshark](https://img.shields.io/badge/Wireshark-1b1238?style=flat-square&logo=wireshark&logoColor=white&labelColor=6e4fc4)
-![ESP32](https://img.shields.io/badge/ESP32-1b1238?style=flat-square&logo=espressif&logoColor=white&labelColor=6e4fc4)
-![Arduino](https://img.shields.io/badge/Arduino-1b1238?style=flat-square&logo=arduino&logoColor=white&labelColor=6e4fc4)
-![Git](https://img.shields.io/badge/Git-1b1238?style=flat-square&logo=git&logoColor=white&labelColor=6e4fc4)
-
-</div>
-
----
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-nullpointerx0-1b1238?style=for-the-badge&logo=github&logoColor=white&labelColor=6e4fc4)](https://github.com/nullpointerx0)
-[![Email](https://img.shields.io/badge/Email-quantum.coder255%40protonmail.com-1b1238?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=6e4fc4)](mailto:quantum.coder255@protonmail.com)
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/footer-still.svg">
-  <img src="assets/footer.svg" width="100%" alt="Process exited with code 0">
-</picture>
-
-</div>
+- [Jute disease early warning](https://github.com/nullpointerx0/-jute-disease-forecast) forecasts a field's weather 48 hours ahead and scores how well conditions suit two crop diseases.
+- [ADAPTSKEL](https://github.com/PRATHVI9607/ADAPTSKEL) keeps shortest paths exact while the graph keeps changing. Team project.
+- At home, `nebula` and `stellar` (a Raspberry Pi 5) run my self-hosted services in Docker.
