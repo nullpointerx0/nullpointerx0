@@ -64,10 +64,11 @@ def footer(animated):
 
 LINES = [
     "Dereferencing null since 0x00.",
-    "I read the traffic without decrypting it.",
-    "My access policies ship with a proof.",
-    "Every write checks the kill switch first.",
-    "Segfaults are just strong opinions.",
+    "Detecting threats in encrypted traffic.",
+    "My homelab has better uptime than my sleep.",
+    "Proving access rules before they ship.",
+    "Containing ransomware in Kubernetes.",
+    "Currently watching: packets and donghua.",
 ]
 
 

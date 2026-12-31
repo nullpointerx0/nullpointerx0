@@ -8,7 +8,7 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <img src="assets/typing-light.svg" width="100%" alt="Dereferencing null since 0x00. I read the traffic without decrypting it. My access policies ship with a proof. Every write checks the kill switch first. Segfaults are just strong opinions.">
+  <img src="assets/typing-light.svg" width="100%" alt="Dereferencing null since 0x00. Detecting threats in encrypted traffic. My homelab has better uptime than my sleep. Proving access rules before they ship. Containing ransomware in Kubernetes. Currently watching: packets and donghua.">
 </picture>
 
 [![GitHub](https://img.shields.io/badge/GitHub-nullpointerx0-1b1238?style=for-the-badge&logo=github&logoColor=white&labelColor=6e4fc4)](https://github.com/nullpointerx0)
