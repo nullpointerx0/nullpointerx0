@@ -9,12 +9,16 @@ I build security tools, and I want them to show their working. I'm a second-year
 
 ## [AnchorGate](https://github.com/nullpointerx0/AnchorGate) catches malware hiding in AI traffic
 
-<a href="https://github.com/nullpointerx0/AnchorGate"><picture>
+<p>
+<a href="https://github.com/nullpointerx0/AnchorGate">
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/anchorgate-dark-small.svg">
   <source media="(max-width: 600px)" srcset="assets/anchorgate-light-small.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/anchorgate-dark.svg">
   <img src="assets/anchorgate-light.svg" width="100%" alt="Traffic from three programs passes a gate. OpenCode and Codex come out benign. The malware emulator, whose packets repeat at a fixed interval, is flagged as a command channel.">
-</picture></a>
+</picture>
+</a>
+</p>
 
 **Why it matters:** firewalls trust calls to AI services, so attackers have started sending their commands through them. Decrypting everyone's traffic to find them creates a privacy problem of its own. AnchorGate never opens it. It works from packet sizes, directions and timing, plus server names when they're visible, and names the program behind each alert.
 
@@ -24,12 +28,16 @@ I build security tools, and I want them to show their working. I'm a second-year
 
 ### [ADCE](https://github.com/nullpointerx0/ADCE) makes the database refuse
 
-<a href="https://github.com/nullpointerx0/ADCE"><picture>
+<p>
+<a href="https://github.com/nullpointerx0/ADCE">
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/adce-dark-small.svg">
   <source media="(max-width: 600px)" srcset="assets/adce-light-small.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/adce-dark.svg">
   <img src="assets/adce-light.svg" width="100%" alt="The same query returns 57 rows when the purpose is LOAN_ASSESSMENT and 0 rows when it is CROSS_SELL.">
-</picture></a>
+</picture>
+</a>
+</p>
 
 **Why it matters:** consent is usually checked in application code, and one service that forgets the check leaks someone's data. ADCE moves the rule into PostgreSQL. The same query gives a loan service 57 rows and a marketing dashboard none.
 
@@ -39,12 +47,16 @@ I build security tools, and I want them to show their working. I'm a second-year
 
 ### [KubeHeal](https://github.com/PRATHVI9607/Unisys_Model/tree/kubeheal-final) contains ransomware in a cluster
 
-<a href="https://github.com/PRATHVI9607/Unisys_Model/tree/kubeheal-final"><picture>
+<p>
+<a href="https://github.com/PRATHVI9607/Unisys_Model/tree/kubeheal-final">
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/kubeheal-dark-small.svg">
   <source media="(max-width: 600px)" srcset="assets/kubeheal-light-small.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/kubeheal-dark.svg">
   <img src="assets/kubeheal-light.svg" width="100%" alt="One pod in a row starts encrypting files and turns red. It is frozen, snapshotted, quarantined, restored, rescanned and released healthy.">
-</picture></a>
+</picture>
+</a>
+</p>
 
 **Why it matters:** once a container starts encrypting files, every minute spent waiting for a person costs data. I built the Executor, the one agent in this team project that is allowed to make the fix. It checks a kill switch before every write.
 
@@ -54,12 +66,16 @@ I build security tools, and I want them to show their working. I'm a second-year
 
 ### [SEATL](https://github.com/nullpointerx0/SEATL) solves a puzzle too big to brute-force
 
-<a href="https://github.com/nullpointerx0/SEATL"><picture>
+<p>
+<a href="https://github.com/nullpointerx0/SEATL">
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/seatl-dark-small.svg">
   <source media="(max-width: 600px)" srcset="assets/seatl-light-small.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/seatl-dark.svg">
   <img src="assets/seatl-light.svg" width="100%" alt="A labeling of K(5,5) found by the solver. Edges light up in order of weight and fill every slot from 22 to 46 exactly once.">
-</picture></a>
+</picture>
+</a>
+</p>
 
 **Why it matters:** number every edge of a graph so that the totals run in one unbroken sequence, with no repeats and no gaps. K(25,25) has 625 edges, so trying every order is hopeless. The animation is a real K(5,5) answer from the solver.
 
