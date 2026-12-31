@@ -7,7 +7,7 @@
 
 ## About me
 
-I'm Pranav, a second-year computer science student at RV College of Engineering, Bengaluru, graduating in 2028. I'm heading into cybersecurity, and my projects so far are on the defending side: noticing an attack, limiting the damage, and proving that a rule does what it claims.
+I'm Pranav, a third-year computer science student at RV College of Engineering, Bengaluru, graduating in 2028. I'm heading into cybersecurity, and my projects so far are on the defending side: noticing an attack, limiting the damage, and proving that a rule does what it claims.
 
 - **I detect.** Encrypted traffic still has a shape. I train models to tell a coding agent from malware by that shape, without opening anyone's messages.
 - **I contain.** When something goes wrong in a cluster, my code freezes it, isolates it and restores it. A person can stop it at any point.
