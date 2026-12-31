@@ -9,7 +9,9 @@
 
 I'm Pranav, a third-year computer science student at RV College of Engineering, Bengaluru, graduating in 2028. I'm heading into cybersecurity, and my projects so far are on the defending side: noticing an attack, limiting the damage, and proving that a rule does what it claims.
 
-At home I run my own services in Docker on two machines, `nebula` and `stellar` (a Raspberry Pi 5). Off the clock, it's anime, donghua and manhwa. Reach me at [quantum.coder255@protonmail.com](mailto:quantum.coder255@protonmail.com).
+I also keep a three-machine homelab. `stellar`, a Raspberry Pi 5, looks after the network. `nebula` is for my apps and projects. `voyager`, an old laptop running Proxmox, is the playground, where breaking things is the point.
+
+Off the clock, it's anime, donghua and manhwa. Reach me at [quantum.coder255@protonmail.com](mailto:quantum.coder255@protonmail.com).
 
 ## [AnchorGate](https://github.com/nullpointerx0/AnchorGate) catches malware hiding in AI traffic
 
