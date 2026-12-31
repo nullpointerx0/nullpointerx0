@@ -5,7 +5,18 @@
   <img src="assets/header-light.svg" width="100%" alt="Pranav V. The handle nullpointerx0 is a pointer that moves along six memory addresses and prints the line stored at each one.">
 </picture>
 
-I build security tools, and I want them to show their working. I'm a second-year computer science student at RV College of Engineering, Bengaluru, graduating in 2028. Reach me at [quantum.coder255@protonmail.com](mailto:quantum.coder255@protonmail.com).
+## About me
+
+I'm Pranav, a second-year computer science student at RV College of Engineering, Bengaluru, graduating in 2028. I'm heading into cybersecurity, and my projects so far are on the defending side: noticing an attack, limiting the damage, and proving that a rule does what it claims.
+
+- **I detect.** Encrypted traffic still has a shape. I train models to tell a coding agent from malware by that shape, without opening anyone's messages.
+- **I contain.** When something goes wrong in a cluster, my code freezes it, isolates it and restores it. A person can stop it at any point.
+- **I prove.** I'd rather check a rule than trust it, so my access policies go through a solver and my graph solver checks every answer it gives.
+- **I run things.** Two machines at home, `nebula` and `stellar` (a Raspberry Pi 5), host my own services in Docker.
+
+I put the limits of a project next to its results. If something was only tested in a lab, this page says so.
+
+Off the clock, it's anime, donghua and manhwa. Reach me at [quantum.coder255@protonmail.com](mailto:quantum.coder255@protonmail.com).
 
 ## [AnchorGate](https://github.com/nullpointerx0/AnchorGate) catches malware hiding in AI traffic
 
@@ -87,7 +98,6 @@ I build security tools, and I want them to show their working. I'm a second-year
 
 - [Jute disease early warning](https://github.com/nullpointerx0/-jute-disease-forecast) forecasts a field's weather 48 hours ahead and scores how well conditions suit two crop diseases.
 - [ADAPTSKEL](https://github.com/PRATHVI9607/ADAPTSKEL) keeps shortest paths exact while the graph keeps changing. Team project.
-- At home, `nebula` and `stellar` (a Raspberry Pi 5) run my self-hosted services in Docker.
 
 ## Skills, and where I used them
 
