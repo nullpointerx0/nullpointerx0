@@ -23,7 +23,7 @@
 
 I build security and systems projects, and I like the kind where being wrong is visible: a detector that reports its false alarms, a policy that has to be proved before it installs, an agent that checks a kill switch before it touches a cluster.
 
-B.E. Computer Science and Engineering at RV College of Engineering, Bengaluru. Second year, class of 2028. Junior Hardware Lead at IEEE Tech4Good.
+B.E. Computer Science and Engineering at RV College of Engineering, Bengaluru. Second year, class of 2028.
 
 ---
 
@@ -31,11 +31,11 @@ B.E. Computer Science and Engineering at RV College of Engineering, Bengaluru. S
 
 | Area | What I do |
 |---|---|
-| Network security | Encrypted-traffic analysis, malicious AI-channel detection, log pipelines |
+| Network security | Encrypted-traffic analysis, malicious AI-channel detection |
 | Verified access control | Consent rules enforced as row-level security and proved with Z3 |
 | Cloud and containers | Kubernetes incident response, ransomware containment, Docker everywhere |
 | Algorithms | Parallel search in C++, graph labeling, dynamic shortest paths |
-| Hardware and IoT | ESP32 sensor nodes, LoRa radios, assistive devices |
+| Hardware and IoT | ESP32 firmware, MQTT pipelines, sensor dashboards |
 
 ---
 
@@ -84,7 +84,7 @@ Parallel C++ solver for super edge-antimagic total labelings of complete biparti
 </tr>
 </table>
 
-Also: [jute disease early warning](https://github.com/nullpointerx0/-jute-disease-forecast) (ESP32 to LSTM), [ADAPTSKEL](https://github.com/PRATHVI9607/ADAPTSKEL) (shortest paths on changing graphs, team) and [ULPF](https://github.com/Bulgy06/ULPF) (log pipeline that notices parser drift, team).
+Also: [jute disease early warning](https://github.com/nullpointerx0/-jute-disease-forecast) (ESP32 to LSTM) and [ADAPTSKEL](https://github.com/PRATHVI9607/ADAPTSKEL) (shortest paths on changing graphs, team).
 
 ---
 
@@ -107,25 +107,11 @@ Also: [jute disease early warning](https://github.com/nullpointerx0/-jute-diseas
 ![React](https://img.shields.io/badge/React-1b1238?style=flat-square&logo=react&logoColor=white&labelColor=6e4fc4)
 ![Caddy](https://img.shields.io/badge/Caddy-1b1238?style=flat-square&logo=caddy&logoColor=white&labelColor=6e4fc4)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1b1238?style=flat-square&logo=wireshark&logoColor=white&labelColor=6e4fc4)
-![Tailscale](https://img.shields.io/badge/Tailscale-1b1238?style=flat-square&logo=tailscale&logoColor=white&labelColor=6e4fc4)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-1b1238?style=flat-square&logo=raspberrypi&logoColor=white&labelColor=6e4fc4)
 ![ESP32](https://img.shields.io/badge/ESP32-1b1238?style=flat-square&logo=espressif&logoColor=white&labelColor=6e4fc4)
 ![Arduino](https://img.shields.io/badge/Arduino-1b1238?style=flat-square&logo=arduino&logoColor=white&labelColor=6e4fc4)
 ![Git](https://img.shields.io/badge/Git-1b1238?style=flat-square&logo=git&logoColor=white&labelColor=6e4fc4)
 
 </div>
-
----
-
-## Currently Running
-
-```
-0x00  homelab     nebula + stellar (Raspberry Pi 5), self-hosted services on Docker
-0x08  hardware    EmpowerType, an audio-guided keyboard trainer for visually impaired adults
-0x10  radio       two ESP32 boards talking LoRa over Meshtastic
-0x18  learning    CCNA
-0x20  idle        anime, donghua, manhwa
-```
 
 ---
 
