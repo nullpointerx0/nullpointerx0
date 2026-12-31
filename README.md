@@ -88,3 +88,28 @@ I build security tools, and I want them to show their working. I'm a second-year
 - [Jute disease early warning](https://github.com/nullpointerx0/-jute-disease-forecast) forecasts a field's weather 48 hours ahead and scores how well conditions suit two crop diseases.
 - [ADAPTSKEL](https://github.com/PRATHVI9607/ADAPTSKEL) keeps shortest paths exact while the graph keeps changing. Team project.
 - At home, `nebula` and `stellar` (a Raspberry Pi 5) run my self-hosted services in Docker.
+
+## Skills, and where I used them
+
+- **Network security:** packet capture, TLS metadata, traffic classification (AnchorGate)
+- **Data protection:** row-level security, Z3 proofs, signed records, hash-chained audit logs (ADCE)
+- **Incident response:** pod quarantine, volume snapshots, signed containment requests, kill switches (KubeHeal)
+- **Machine learning:** LightGBM, scikit-learn, conformal prediction (AnchorGate), PyTorch LSTMs (jute)
+- **Cloud and containers:** Kubernetes, Helm, Redis streams (KubeHeal), Docker Compose (AnchorGate, ADCE, jute), GitHub Actions (ADCE)
+- **Backend and data:** FastAPI (AnchorGate, ADCE, jute), PostgreSQL and MongoDB (ADCE), MQTT and SQLite (jute)
+- **Algorithms:** parallel tabu search with OpenMP (SEATL), dynamic shortest paths (ADAPTSKEL)
+- **Embedded:** ESP32 firmware and ESP-NOW radio (jute)
+- **Languages:** Python, C++, SQL, JavaScript
+
+## 2026 in commits
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/year-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/year-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
+  <img src="assets/year-light.svg" width="100%" alt="A hex dump of 2026 with one byte per day. 634 contributions on 40 days, 142 on the busiest. Commits by project: KubeHeal 300, ADCE 135, AnchorGate 44, three others 21.">
+</picture>
+
+Each byte is one day, and its value is that day's GitHub contributions in hex. The year adds up to 634, of which 415 are in private repos. The busiest day was 21 November: `8e`, or 142.
+
+The bars count my own commits in each repo, without merges. The three others are SEATL, jute and ADAPTSKEL. The KubeHeal ones are on the team repo's `kubeheal-final` branch, which GitHub leaves out of the 634.

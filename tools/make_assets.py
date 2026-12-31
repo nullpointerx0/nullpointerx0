@@ -1,6 +1,9 @@
 """Draws every animation on the profile. Run: python tools/make_assets.py (needs fonttools and brotli)."""
 import base64
+import calendar
 import io
+import json
+import math
 import pathlib
 import random
 
@@ -266,12 +269,58 @@ def seatl(c, w):
     return svg(w, h, "A labeling of K(5,5) found by the solver. Edges light up in order of weight and fill every slot from 22 to 46 exactly once.", css, body + slots, c)
 
 
+# ---------------------------------------------------------------- the year
+
+def year(c, w):
+    """A hex dump of the year. Every byte is one day, and its value is that day's contributions."""
+    data = json.loads((ROOT / "year.json").read_text())
+    days, peak = data["days"], max(data["days"].values())
+    small = w < 600
+    left = 34 if small else 56
+    pitch, row, bh = (w - left) / 31, (15 if small else 24), (12 if small else 20)
+    body, order = "", sorted(days)
+    for m in range(1, 13):
+        y = (m - 1) * row
+        body += f'<text x="0" y="{y + bh * .78:.1f}" style="font-size:{10 if small else 13}px">{calendar.month_abbr[m].lower()}</text>'
+        for dd in range(1, calendar.monthrange(data["year"], m)[1] + 1):
+            n = days.get(f"{m:02d}-{dd:02d}", 0)
+            x = left + (dd - 1) * pitch
+            mid, base = x + pitch / 2, y + bh * .76
+            if small:
+                body += f'<rect x="{x + 1:.1f}" y="{y}" width="{pitch - 2:.1f}" height="{bh}" rx="1.5" fill="{c["line"]}" fill-opacity=".38"/>'
+            else:
+                body += f'<text x="{mid:.1f}" y="{base:.1f}" text-anchor="middle" style="font-size:12px;fill:{c["line"]}">00</text>'
+            if n:
+                k = .28 + .72 * math.log(n + 1) / math.log(peak + 1)
+                delay = order.index(f"{m:02d}-{dd:02d}") * .14
+                ink = c["on"] if k > .62 else c["ink"]
+                body += (f'<g class="d" style="animation-delay:{delay:.2f}s"><rect x="{x + 1:.1f}" y="{y}" width="{pitch - 2:.1f}" height="{bh}" rx="{1.5 if small else 2.5}" fill="{c["on"]}"/>'
+                         f'<rect x="{x + 1:.1f}" y="{y}" width="{pitch - 2:.1f}" height="{bh}" rx="{1.5 if small else 2.5}" fill="{c["key"]}" fill-opacity="{k:.2f}"/>'
+                         + ("" if small else f'<text class="b" x="{mid:.1f}" y="{base:.1f}" text-anchor="middle" style="font-size:12px;fill:{ink}">{n:02x}</text>') + "</g>")
+    top = 12 * row + (24 if small else 34)
+    commits = data["commits"]
+    lab, num = (104, 34) if small else (150, 50)
+    fs, step, thick = (11, 22, 9) if small else (14, 28, 12)
+    full = w - lab - num
+    for i, (name, n) in enumerate(commits.items()):
+        y = top + i * step
+        ln = full * n / max(commits.values())
+        body += (f'<text class="{"" if i == len(commits) - 1 else "i"}" x="0" y="{y + thick * .92:.1f}" style="font-size:{fs}px">{name}</text>'
+                 f'<rect class="bar" x="{lab}" y="{y}" width="{ln:.1f}" height="{thick}" rx="2" fill="{c["key"]}" style="animation-delay:{i * .18:.2f}s;transform-origin:{lab}px 0"/>'
+                 f'<text class="b i" x="{lab + ln + 8:.1f}" y="{y + thick * .92:.1f}" style="font-size:{fs}px">{n}</text>')
+    h = top + len(commits) * step - (step - thick) + 6
+    css = ('.d{animation:d 16s infinite both}@keyframes d{0%{opacity:0}2%,90%{opacity:1}96%,100%{opacity:0}}'
+           '.bar{animation:bar 16s cubic-bezier(.2,.8,.2,1) infinite both}@keyframes bar{0%{transform:scaleX(0)}9%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}')
+    total = ", ".join(f"{k} {v}" for k, v in commits.items())
+    return svg(w, h, f"A hex dump of {data['year']} with one byte per day. {sum(days.values())} contributions on {len(days)} days, {peak} on the busiest. Commits by project: {total}.", css, body, c)
+
+
 def main():
     f = TTFont(ROOT / "fonts" / "martian-mono-latin-400-normal.woff2")
     adv = f["hmtx"]["a"][0] / f["head"].unitsPerEm
     global EM
     EM = adv
-    for fn in (header, anchorgate, adce, kubeheal, seatl):
+    for fn in (header, anchorgate, adce, kubeheal, seatl, year):
         for theme, colours in THEMES.items():
             for name, width in (("", 860), ("-small", 420)):
                 (OUT / f"{fn.__name__}-{theme}{name}.svg").write_text(fn(colours, width), encoding="utf-8", newline="\n")
