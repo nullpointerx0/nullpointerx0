@@ -9,14 +9,7 @@
 
 I'm Pranav, a third-year computer science student at RV College of Engineering, Bengaluru, graduating in 2028. I'm heading into cybersecurity, and my projects so far are on the defending side: noticing an attack, limiting the damage, and proving that a rule does what it claims.
 
-- **I detect.** Encrypted traffic still has a shape. I train models to tell a coding agent from malware by that shape, without opening anyone's messages.
-- **I contain.** When something goes wrong in a cluster, my code freezes it, isolates it and restores it. A person can stop it at any point.
-- **I prove.** I'd rather check a rule than trust it, so my access policies go through a solver and my graph solver checks every answer it gives.
-- **I run things.** Two machines at home, `nebula` and `stellar` (a Raspberry Pi 5), host my own services in Docker.
-
-I put the limits of a project next to its results. If something was only tested in a lab, this page says so.
-
-Off the clock, it's anime, donghua and manhwa. Reach me at [quantum.coder255@protonmail.com](mailto:quantum.coder255@protonmail.com).
+At home I run my own services in Docker on two machines, `nebula` and `stellar` (a Raspberry Pi 5). Off the clock, it's anime, donghua and manhwa. Reach me at [quantum.coder255@protonmail.com](mailto:quantum.coder255@protonmail.com).
 
 ## [AnchorGate](https://github.com/nullpointerx0/AnchorGate) catches malware hiding in AI traffic
 
